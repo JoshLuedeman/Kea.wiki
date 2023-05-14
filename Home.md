@@ -1,5 +1,3 @@
-# Kea Wiki
-
 Welcome to the Kea wiki! This will be the center for all documentation around for the project. If you are looking for information about Kea, and are unable to find it here, please reach out to [@JoshLuedeman](https://github.com/JoshLuedeman) on GitHub or [@JoshLuedeman](https://twitter.com/JoshLuedeman) on Twitter.
 
 ## Table of Contents

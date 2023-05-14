@@ -1,5 +1,3 @@
-# Brainstorming
-
 This section will be a chronology of the brainstorming process for the project. This will include all of the ideas that I have for the project, and will conclude with design decisions and why they were made. As decisions and ideas are made, they will be reflected at the end of the brainstorming document for that piece of the application. If a decision is revisited or changed as the project moves forward, the revision of the decision will be added as an additional dated comment in that document.
 
 ## The Flow
